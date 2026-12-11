@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonnies Bakery | Custom Cakes & Pastries in Mumbai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div>
+                <h1 class="text-2xl font-serif font-bold text-rose-900">Bonnies Bakery</h1>
+                <p class="text-xs text-stone-500 tracking-wider uppercase">P K Road, Mumbai</p>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="mailto:bonniedsilva@gmail.com" class="hidden md:inline-block text-sm text-stone-600 hover:text-rose-900 font-medium">bonniedsilva@gmail.com</a>
+                <a href="#order" class="bg-rose-900 hover:bg-rose-800 text-white px-5 py-2.5 rounded-full font-medium text-sm transition shadow-sm">
+                    Order Custom Cake
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-b from-rose-50/50 to-stone-50 py-24 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="bg-rose-100 text-rose-800 text-xs font-semibold px-3.5 py-1.5 rounded-full uppercase tracking-wider">Mumbai's Finest Custom Confections</span>
+            <h2 class="text-4xl md:text-6xl font-serif font-bold text-stone-900 mt-6 mb-6 leading-tight">Exquisite Designer Cakes & Artisanal Pastries</h2>
+            <p class="text-lg text-stone-600 mb-10 max-w-2xl mx-auto">Handcrafted celebration cakes, decorated cookies, and gourmet treats made fresh for every special moment in Mumbai.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#order" class="bg-rose-900 hover:bg-rose-800 text-white font-medium px-8 py-3.5 rounded-full text-base shadow transition">Enquire Now</a>
+                <a href="mailto:bonniedsilva@gmail.com" class="bg-white hover:bg-stone-100 text-stone-800 border border-stone-200 font-medium px-8 py-3.5 rounded-full text-base transition">Email Us Directly</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Grid -->
+    <section class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h3 class="text-3xl font-serif font-bold text-stone-900">Our Signature Creations</h3>
+            <p class="text-stone-500 mt-2">Baked with love and premium ingredients on P K Road, Mumbai.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100">
+                <div class="text-3xl mb-4">🎂</div>
+                <h4 class="text-xl font-serif font-bold mb-2 text-stone-900">Custom Designer Cakes</h4>
+                <p class="text-stone-600 text-sm leading-relaxed">Bespoke multi-tier wedding, birthday, and anniversary cakes tailored to your exact theme and flavor profile.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100">
+                <div class="text-3xl mb-4">🍪</div>
+                <h4 class="text-xl font-serif font-bold mb-2 text-stone-900">Decorated Cookies & Favours</h4>
+                <p class="text-stone-600 text-sm leading-relaxed">Hand-iced artisanal cookies and gift boxes designed for festive giveaways, baby showers, and corporate events.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100">
+                <div class="text-3xl mb-4">🥐</div>
+                <h4 class="text-xl font-serif font-bold mb-2 text-stone-900">Fresh Pastries & Puffs</h4>
+                <p class="text-stone-600 text-sm leading-relaxed">Daily-baked flaky puffs, savory bites, and gourmet pastries ready for pickup or local celebration.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order / Inquiry Form Section -->
+    <section id="order" class="py-20 px-6 bg-stone-100 border-t border-stone-200">
+        <div class="max-w-2xl mx-auto bg-white p-8 md:p-12 rounded-3xl shadow-sm border border-stone-200">
+            <div class="text-center mb-8">
+                <h3 class="text-2xl font-serif font-bold text-stone-900">Place an Enquiry</h3>
+                <p class="text-stone-500 text-sm mt-1">Send us your requirements and we'll get back to you promptly.</p>
+            </div>
+            <form onsubmit="event.preventDefault(); alert('Demo form submission: In production, this emails bonniedsilva@gmail.com instantly.');" class="space-y-5">
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Your Name</label>
+                    <input type="text" required class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-rose-900" placeholder="Priya Sharma">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Email / Phone</label>
+                    <input type="text" required class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-rose-900" placeholder="priya@example.com / +91 98765 43210">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Event Details & Requirements</label>
+                    <textarea rows="4" required class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-rose-900" placeholder="E.g., 2-tier chocolate truffle birthday cake for 25 people on Saturday..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-rose-900 hover:bg-rose-800 text-white font-medium py-3.5 rounded-xl text-sm transition shadow">Send Enquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-stone-400 py-12 px-6 text-center text-xs">
+        <p class="mb-2">📍 P K Road, Mumbai, India | ✉️ bonniedsilva@gmail.com</p>
+        <p>&copy; 2026 Bonnies Bakery. All rights reserved. | Demo concept created for client acquisition.</p>
+    </footer>
+</body>
+</html>
