@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yellow Bakery - Fresh Cakes & Breads</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+        header { background: #fbc02d; color: #333; padding: 40px 20px; text-align: center; border-radius: 10px 10px 0 0; }
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        header p { font-size: 1.2em; color: #555; }
+        .hero { background: linear-gradient(135deg, #fffde7 0%, #fff9c4 100%); padding: 40px 20px; text-align: center; border-radius: 0 0 10px 10px; margin-bottom: 30px; }
+        .hero h2 { color: #f57f17; font-size: 2em; margin-bottom: 15px; }
+        .hero p { font-size: 1.1em; color: #555; max-width: 600px; margin: 0 auto; }
+        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-bottom: 40px; }
+        .info-card { background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-left: 5px solid #fbc02d; }
+        .info-card h3 { color: #f57f17; margin-bottom: 15px; font-size: 1.3em; }
+        .info-card p { margin-bottom: 10px; color: #666; }
+        .info-card .email { color: #e65100; font-weight: bold; }
+        .info-card .phone { color: #f57f17; font-weight: bold; }
+        .cta-section { background: #fbc02d; color: #333; padding: 40px 20px; text-align: center; border-radius: 10px; margin-top: 40px; }
+        .cta-section h2 { font-size: 1.8em; margin-bottom: 20px; }
+        .cta-section p { margin-bottom: 25px; font-size: 1.1em; color: #555; }
+        .contact-btn { display: inline-block; background: #333; color: #fbc02d; padding: 15px 40px; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 1.1em; transition: transform 0.3s; }
+        .contact-btn:hover { transform: scale(1.05); background: #555; }
+        .services { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin: 30px 0; }
+        .service-badge { background: #fffde7; color: #f57f17; padding: 8px 16px; border-radius: 20px; font-size: 0.9em; font-weight: 500; }
+        footer { text-align: center; padding: 20px; color: #777; font-size: 0.9em; margin-top: 30px; border-top: 1px solid #eee; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Yellow Bakery</h1>
+            <p>Fresh Cakes, Pastries & Breads</p>
+        </header>
+
+        <div class="hero">
+            <h2>Fresh Bakes for Every Occasion</h2>
+            <p>Delicious cakes, pastries, and breads baked fresh daily. Perfect for celebrations, gatherings, or everyday treats.</p>
+            <div class="services">
+                <span class="service-badge">Custom Cakes</span>
+                <span class="service-badge">Fresh Breads</span>
+                <span class="service-badge">Pastries</span>
+                <span class="service-badge">Cakes</span>
+                <span class="service-badge">Custom Orders</span>
+            </div>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Contact Information</h3>
+                <p><span class="email">Email:</span> YELLOW.BAKERY@GMAIL.COM</p>
+                <p><span class="phone">Phone:</span> +91 94152 65616</p>
+                <p><strong>Ready to take orders!</span> Contact us for custom cakes and bakery items.</p>
+            </div>
+            <div class="info-card">
+                <h3>Why Choose Us?</h3>
+                <p>Freshly baked daily</p>
+                <p>Quality ingredients</p>
+                <p>Custom cakes for all occasions</p>
+                <p>Affordable pricing</p>
+                <p>Friendly service</p>
+            </div>
+            <div class="info-card">
+                <h3>Our Products</h3>
+                <p>Custom celebration cakes</p>
+                <p>Fresh breads</p>
+                <p>Pastries and cookies</p>
+                <p>Muffins</p>
+                <p>Custom bakery orders</p>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>Order Your Fresh Bakes Today</h2>
+            <p>Contact Yellow Bakery for delicious, freshly baked cakes and pastries.</p>
+            <a href="mailto:YELLOW.BAKERY@GMAIL.COM" class="contact-btn">Email Us Now</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Yellow Bakery</p>
+        <p>Demo website created for business outreach purposes</p>
+    </footer>
+</body>
+</html>

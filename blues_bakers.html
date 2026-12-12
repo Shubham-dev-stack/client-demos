@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blues Bakers - Bakery 'N' Cafe</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+        header { background: #455a64; color: white; padding: 40px 20px; text-align: center; border-radius: 10px 10px 0 0; }
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        header p { font-size: 1.2em; opacity: 0.9; }
+        .hero { background: linear-gradient(135deg, #eceff1 0%, #cfd8dc 100%); padding: 40px 20px; text-align: center; border-radius: 0 0 10px 10px; margin-bottom: 30px; }
+        .hero h2 { color: #455a64; font-size: 2em; margin-bottom: 15px; }
+        .hero p { font-size: 1.1em; color: #555; max-width: 600px; margin: 0 auto; }
+        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-bottom: 40px; }
+        .info-card { background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-left: 5px solid #455a64; }
+        .info-card h3 { color: #455a64; margin-bottom: 15px; font-size: 1.3em; }
+        .info-card p { margin-bottom: 10px; color: #666; }
+        .info-card .email { color: #263238; font-weight: bold; }
+        .info-card .phone { color: #455a64; font-weight: bold; }
+        .cta-section { background: #455a64; color: white; padding: 40px 20px; text-align: center; border-radius: 10px; margin-top: 40px; }
+        .cta-section h2 { font-size: 1.8em; margin-bottom: 20px; }
+        .cta-section p { margin-bottom: 25px; font-size: 1.1em; opacity: 0.9; }
+        .contact-btn { display: inline-block; background: #ffd700; color: #455a64; padding: 15px 40px; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 1.1em; transition: transform 0.3s; }
+        .contact-btn:hover { transform: scale(1.05); background: #fbc02d; }
+        .services { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin: 30px 0; }
+        .service-badge { background: #eceff1; color: #455a64; padding: 8px 16px; border-radius: 20px; font-size: 0.9em; font-weight: 500; }
+        footer { text-align: center; padding: 20px; color: #777; font-size: 0.9em; margin-top: 30px; border-top: 1px solid #eee; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Blues Bakers</h1>
+            <p>Bakery 'N' Cafe - Fresh Baked Goods</p>
+        </header>
+
+        <div class="hero">
+            <h2>Fresh Bakes, Great Taste</h2>
+            <p>Your neighborhood bakery serving fresh cakes, pastries, and baked goods. Visit our bakery counter for customized cakes and daily treats.</p>
+            <div class="services">
+                <span class="service-badge">Custom Cakes</span>
+                <span class="service-badge">Fresh Breads</span>
+                <span class="service-badge">Pastries</span>
+                <span class="service-badge">Cafe Items</span>
+                <span class="service-badge">Bakery Counter Orders</span>
+            </div>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Contact Information</h3>
+                <p><span class="email">Email:</span> bluesbakers88@gmail.com</p>
+                <p><span class="phone">Phone:</span> +91 98143 33832</p>
+                <p><strong>Note:</span> Booking for customized cakes done only at bakery counter. Kindly visit to place your order.</p>
+            </div>
+            <div class="info-card">
+                <h3>Why Choose Us?</h3>
+                <p>Freshly baked goods daily</p>
+                <p>Custom cakes for all occasions</p>
+                <p>Quality ingredients</p>
+                <p>Friendly neighborhood bakery</p>
+                <p>Cafe-style treats</p>
+            </div>
+            <div class="info-card">
+                <h3>Our Products</h3>
+                <p>Custom celebration cakes</p>
+                <p>Fresh breads and buns</p>
+                <p>Cookies and pastries</p>
+                <p>Muffins and cupcakes</p>
+                <p>Cafe beverages</p>
+                <p>Customized cake orders (at counter)</p>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>Visit Our Bakery Today</h2>
+            <p>Drop by Blues Bakers for fresh cakes, pastries, and customized orders.</p>
+            <a href="mailto:bluesbakers88@gmail.com" class="contact-btn">Email Us Now</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Blues Bakers - Bakery 'N' Cafe</p>
+        <p>Demo website created for business outreach purposes</p>
+    </footer>
+</body>
+</html>
