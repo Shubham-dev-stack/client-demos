@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fantasy Bakery & Cafe | Fresh Cakes, Pastries & Cafe - Indore</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'Inter', sans-serif; }
+  h1, h2, h3 { font-family: 'Playfair Display', serif; }
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.active { opacity: 1; transform: translateY(0); }
+  .glass { background: rgba(255,255,255,0.7); backdrop-filter: blur(8px); }
+</style>
+</head>
+<body class="bg-stone-50 text-stone-900">
+
+<header class="bg-white/80 glass sticky top-0 z-50 border-b border-stone-200">
+  <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
+    <div class="flex items-center gap-2">
+      <span class="bg-rose-100 text-rose-900 px-2.5 py-0.5 rounded text-xs font-semibold tracking-wider uppercase">demo</span>
+      <span class="text-xl font-serif font-bold text-rose-900 tracking-tight">Shubham Dev</span>
+    </div>
+    <nav class="hidden md:flex gap-6 text-sm font-medium text-stone-600">
+      <a href="#services" class="hover:text-rose-600 transition">Menu</a>
+      <a href="#about" class="hover:text-rose-600 transition">About</a>
+      <a href="mailto:fantasybakery25@gmail.com?subject=Order%20enquiry%20-%20Fantasy%20Bakery%20%26%20Cafe" class="hover:text-rose-600 transition">Order Now</a>
+    </nav>
+  </div>
+</header>
+
+<section class="bg-gradient-to-b from-rose-50 to-stone-50 py-20 border-b border-stone-200 reveal">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <span class="text-rose-600 font-semibold text-sm uppercase tracking-wender">Bakery &bull; Cafe &bull; Indore</span>
+    <h1 class="text-4xl md:text-6xl font-bold text-rose-900 mt-2 mb-6">Fantasy Bakery &amp; Cafe</h1>
+    <p class="text-stone-600 text-lg max-w-2xl mx-auto">
+      Fresh cakes, pastries, cookies &amp; cafe beverages, baked daily in Old Palasia, Indore.<br>
+      <strong class="text-rose-900">LG 2, Navneet Plaza, Old Palasia, Indore - 452001</strong> |
+      <strong class="text-rose-900">9685410772</strong> |
+      <strong class="text-rose-900">fantasybakery25@gmail.com</strong>
+    </p>
+    <div class="flex flex-col sm:flex-row justify-center gap-4 mt-10">
+      <a href="tel:9685410772" class="bg-rose-900 hover:bg-rose-800 text-white px-9 py-3.5 rounded-xl font-semibold shadow-lg hover:shadow-rose-200 transition">Call 9685410772</a>
+      <a href="https://wa.me/919685410772" class="bg-green-600 hover:bg-green-700 text-white px-9 py-3.5 rounded-xl font-semibold shadow-lg hover:shadow-green-200 transition">WhatsApp Order</a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="py-20 px-6 max-w-7xl mx-auto reveal">
+  <div class="grid md:grid-cols-2 gap-16 items-center">
+    <div>
+      <h2 class="text-3xl font-serif font-bold text-rose-900 mb-6">Indore ka apna sweet spot</h2>
+      <p class="text-stone-600 text-lg leading-relaxed mb-6">Fantasy Bakery &amp; Cafe mein aapka swagat hai. Old Palasia ke Navneet Plaza se hum har din fresh cakes, puffs, pastries, cookies aur bread bake karte hain — pure ghee, zero compromise.</p>
+      <p class="text-stone-600 text-lg leading-relaxed mb-8">Birthday ho ya anniversary, office meeting ho ya Sunday treat — custom cakes aur celebration orders ke liye humse call ya WhatsApp par baat karein.</p>
+      <div class="space-y-3 text-stone-600">
+        <p class="flex items-center gap-3"><span class="text-rose-600">&#127969;</span> 10 AM se 7 PM tak khula</p>
+        <p class="flex items-center gap-3"><span class="text-rose-600">&#128680;</span> LG 2, Navneet Plaza, Old Palasia, Indore</p>
+      </div>
+    </div>
+    <div class="bg-rose-50 p-8 md:p-12 rounded-3xl border border-rose-100">
+      <h3 class="text-xl font-serif font-bold text-rose-900 mb-4">Quick Order</h3>
+      <form onsubmit="event.preventDefault(); alert('Demo: order enquiry sent to fantasybakery25@gmail.com');" class="space-y-4">
+        <div class="grid md:grid-cols-2 gap-4">
+          <input type="text" required placeholder="Aapka naam" class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-rose-900">
+          <input type="tel" required placeholder="Phone number" class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-rose-900">
+        </div>
+        <input type="email" required placeholder="Email" class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-rose-900">
+        <textarea required placeholder="Kya order dena hai? (cake, pastry, custom order)" class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-rose-900" rows="3"></textarea>
+        <button class="w-full bg-rose-900 text-white py-3 rounded-xl font-semibold hover:bg-rose-800 transition">Order Place Karein</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="py-20 bg-stone-100 border-y border-stone-200 reveal">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl font-serif font-bold text-rose-900">Menu &amp; Services</h2>
+      <p class="text-stone-500 mt-2">Har roz taza, har ek piece mein pyaar</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100 text-center">
+        <div class="text-3xl mb-4">🎂</div>
+        <h3 class="text-xl font-serif font-bold text-stone-900 mb-2">Custom Cakes</h3>
+        <p class="text-stone-600 text-sm">Birthday, anniversary aur celebration cakes — apni pasand ke design mein.</p>
+      </div>
+      <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100 text-center">
+        <div class="text-3xl mb-4">🥐</div>
+        <h3 class="text-xl font-serif font-bold text-stone-900 mb-2">Pastries &amp; Cookies</h3>
+        <p class="text-stone-600 text-sm">Fresh butter cookies, fruit pastries, puffs aur mithai-style baked treats.</p>
+      </div>
+      <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100 text-center">
+        <div class="text-3xl mb-4">☕</div>
+        <h3 class="text-xl font-serif font-bold text-stone-900 mb-2">Cafe Beverages</h3>
+        <p class="text-stone-600 text-sm">Cold coffee, shakes, chai aur cold drinks — evening snack ke liye perfect.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-stone-200 py-12 reveal">
+  <div class="max-w-7xl mx-auto px-6 text-center text-stone-500 text-sm">
+    <p>Fantasy Bakery &amp; Cafe • LG 2, Navneet Plaza, Old Palasia, Indore • 9685410772 • fantasybakery25@gmail.com</p>
+    <p class="mt-1 text-xs text-stone-400">Demo website prepared by Shubham Dev — free mockup for a local business with no website yet.</p>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var els = document.querySelectorAll('.reveal');
+  var obs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) { entry.target.classList.add('active'); }
+    });
+  }, { threshold: 0.1 });
+  els.forEach(function (el) { obs.observe(el); });
+});
+</script>
+</body>
+</html>
